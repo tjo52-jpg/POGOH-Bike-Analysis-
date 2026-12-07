@@ -27,13 +27,13 @@ Historical POGOH trip records from 2022, following the transition from Healthy R
 
 | Notebook | Description |
 |---|---|
-| `data modeling copy 1.ipynb` | Modeling, predictions, and model evaluation. |
+| `EDA` | Initial exploratory analysis . |
 | `data preparation for part 2.ipynb` | Data cleaning, preparation, and feature engineering. |
-  timothy Ohlwein part 3 - evaluating and predicting 
+| timothy Ohlwein part 3 | Modeling, evaluation and predictions|
 
 ## Data Files
 
-- `POGOH_ALL_TRIPS.csv`
+
 - `POGOH_ML_READY_DAILY_DEMAND.csv`
 - `POGOH_ML_READY_STATION_DAILY_DEMAND.csv`
 - `STATION_EXPORT-1222.csv`
